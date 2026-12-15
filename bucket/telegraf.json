@@ -1,19 +1,19 @@
 {
-    "version": "1.40.4",
+    "version": "1.41.0",
     "description": "The plugin-driven server agent for collecting & reporting metrics.",
     "homepage": "https://www.influxdata.com/time-series-platform/telegraf/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://dl.influxdata.com/telegraf/releases/telegraf-1.40.4_windows_amd64.zip",
-            "hash": "6d0432c641f68caae2b8af416accbcbc62497c85e534dffbca82652dd336e8be"
+            "url": "https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_windows_amd64.zip",
+            "hash": "600528319d754731998e665ffa2ba51d4e17a82e2f4824c3686dee3533ca0c32"
         },
         "32bit": {
-            "url": "https://dl.influxdata.com/telegraf/releases/telegraf-1.40.4_windows_i386.zip",
-            "hash": "f315de6c1101d64640de9ebdfc39880e139d6ef6f121117d40572bc5aca7cb3e"
+            "url": "https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_windows_i386.zip",
+            "hash": "7cc20c68864c2721ff34726d912968046ad7ee88c0fcd201329cdc66182f6ecf"
         }
     },
-    "extract_dir": "telegraf-1.40.4",
+    "extract_dir": "telegraf-1.41.0",
     "bin": "telegraf.exe",
     "persist": "telegraf.conf",
     "env_set": {
